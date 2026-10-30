@@ -1,51 +1,89 @@
+# 🚌 SmartYatri – Intelligent Bus Route Recommendation System
 
-✨ What is SmartYatri?
+SmartYatri is an experimental, offline-friendly public transport intelligence system that processes bus data, learns user preferences, and provides smart route recommendations.
 
-SmartYatri is an experimental, offline-friendly system that simulates and processes bus data, learns user preferences, and serves smart route recommendations — all without relying on the cloud.
+## 🚀 Key Features
 
-Built to explore:
+- **Bus Data Processing:** Generate and process synthetic bus events.
+- **Data Extraction:** Extract bus-related JSON data using Playwright.
+- **ETL Pipeline:** Transform and normalize data into SQLite and Parquet formats.
+- **Route Recommendation:** Recommend routes using user interaction patterns.
+- **Machine Learning:** LightFM collaborative filtering with popularity-based fallback.
+- **Offline API:** FastAPI-based inference service.
+- **Voice Interface:** Offline speech recognition using Vosk and speech synthesis using pyttsx3.
 
-🚏 Public transport intelligence
+## 🛠️ Tech Stack
 
-🤖 Lightweight recommender systems
+- **Language:** Python
+- **Machine Learning:** LightFM, Collaborative Filtering
+- **Data Processing:** Pandas, JSON, Parquet
+- **Database:** SQLite
+- **API:** FastAPI
+- **Automation:** Playwright
+- **Voice:** Vosk, pyttsx3
 
-🗣️ Offline voice interfaces
+## ⚙️ Project Workflow
 
-🧪 End-to-end ML pipelines
+1. Generate or extract bus-related event data.
+2. Process and normalize raw JSON records.
+3. Store structured bus information in SQLite.
+4. Prepare Parquet datasets for model training.
+5. Learn user preferences from route interactions.
+6. Generate personalized route recommendations.
+7. Serve recommendations through an offline API.
 
-🧠 Core Features
-📊 Data & ETL
+## 📂 Repository Structure
 
-Synthetic event generation for testing
+```text
+smart-yatri-project/
+│
+├── main.py       # Data generation, extraction and ETL scripts
+├── app.py        # Application entry point
+├── README.md     # Project documentation
+└── .idea/        # IDE configuration
+```
 
-Optional live JSON extraction from a SPA
+## 💻 Getting Started
 
-Normalization into SQLite + Parquet
+### Clone Repository
 
-Designed for repeatable, local experiments
+```bash
+git clone https://github.com/Abhay650/smart-yatri-project.git
+```
 
-🤖 Route Recommendation
+### Navigate to Project
 
-LightFM collaborative filtering (when available)
+```bash
+cd smart-yatri-project
+```
 
-Weighted implicit feedback (views → favorites → catches)
+### Install Dependencies
 
-Automatic fallback to popularity-based recommendations
+Install the Python packages required by the project according to the application modules.
 
-Cold-start friendly
+### Run the Project
 
-🚀 Offline Inference API
+```bash
+python main.py
+```
 
-FastAPI server
+Refer to the individual scripts for their specific execution requirements.
 
-Zero internet dependency
+## 📚 Key Learning Outcomes
 
-Clean JSON interface for apps or kiosks
+- Building end-to-end data processing pipelines.
+- Understanding collaborative filtering and recommendation systems.
+- Working with structured and unstructured data.
+- Database management using SQLite.
+- Preparing datasets for machine learning.
+- Developing offline AI and voice-based applications.
+- Integrating Python APIs with application workflows.
 
-🗣️ Voice (Offline)
+## 🔗 Project Links
 
-ASR: VOSK speech recognition
+- **GitHub:** https://github.com/Abhay650/smart-yatri-project
 
-TTS: pyttsx3 speech synthesis
 
-Fully local, edge-deployable
+## 👨‍💻 Author
+
+**Abhay Gupta**  
